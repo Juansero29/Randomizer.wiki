@@ -1,0 +1,1 @@
+This should explain how to execute UI tests on iOS for the app
