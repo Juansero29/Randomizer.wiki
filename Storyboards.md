@@ -1,5 +1,11 @@
 All the storyboards for this app.
 
+* [Main Page](https://github.com/Juansero29/Randomizer/wiki/Storyboards#main-page)
+* [Add List Page](https://github.com/Juansero29/Randomizer/wiki/Storyboards#add-list-page)
+* [List Detail Page](https://github.com/Juansero29/Randomizer/wiki/Storyboards#add-list-page)
+* [Randomize Result Page](https://github.com/Juansero29/Randomizer/wiki/Storyboards#add-list-page)
+
+***
 
 # Main Page
 ![No Markup](https://github.com/Juansero29/Randomizer/blob/master/Documentation/Storyboards/0%20-%20HomePage/Randomizer.Storyboards.HomePage.svg)
