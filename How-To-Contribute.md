@@ -1,0 +1,1 @@
+This page should explain how people can contribute to this project
